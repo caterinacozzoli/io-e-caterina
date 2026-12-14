@@ -246,8 +246,8 @@ export default function Deck({
       <main className={s.tela}>
         {/* Le slide spente sono display:none: l'h1 resta fuori, sempre presente */}
         <h1 className="sr-only">Presentazione: {slides[0].titolo}</h1>
-        <p className={s.testata}>Share &amp; Tell – Experience Design</p>
-        <img className={s.logoAngolo} src={asset("/loghi/jakala-quadrato.png")} alt="Jakala" width={160} height={160} />
+        <p className={s.testata}>Caterina fa cose con AI</p>
+        <img className={s.logoAngolo} src={asset("/loghi/caterina.png")} alt="" width={160} height={160} />
         {slides.map((sl, k) => (
             <section
               key={k}
@@ -267,8 +267,8 @@ export default function Deck({
               {sl.corpo && <div className={s.corpo}>{sl.corpo}</div>}
               {stampa && (
                 <>
-                  <p className={s.testata}>Share &amp; Tell – Experience Design</p>
-                  <img className={s.logoAngolo} src={asset("/loghi/jakala-quadrato.png")} alt="" width={160} height={160} />
+                  <p className={s.testata}>Caterina fa cose con AI</p>
+                  <img className={s.logoAngolo} src={asset("/loghi/caterina.png")} alt="" width={160} height={160} />
                   {k === 0 && (
                     <a className={s.online} href={ONLINE}>
                       Presentazione più comoda<span aria-hidden="true"> ↗</span>

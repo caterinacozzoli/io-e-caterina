@@ -54,6 +54,8 @@ export default function Tutorial() {
         Vai al contenuto
       </a>
       <header className={s.testata}>
+        <img src={asset("/loghi/caterina.png")} alt="" width={48} height={48} />
+        <p className={s.etichetta}>Caterina fa cose con AI</p>
         <a href={asset("/")}>← Torna alla presentazione</a>
       </header>
 

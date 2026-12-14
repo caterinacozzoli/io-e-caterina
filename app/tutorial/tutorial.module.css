@@ -43,7 +43,14 @@
   max-width: 760px;
   margin: 0 auto;
   padding: 24px 20px 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
   font-size: 15px;
+}
+.testata a {
+  margin-left: auto;
 }
 
 .contenuto {
