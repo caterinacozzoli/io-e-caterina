@@ -1,0 +1,148 @@
+/* Tutorial: pagina lunga, stessi colori e caratteri del deck */
+
+.pagina {
+  --nero: #171717;
+  --grigio: #555555; /* circa 7:1 su bianco */
+  --linea: #d7d7d7;
+  --fondo-codice: #f4f4f4;
+  --titoli: var(--font-orbit), system-ui, sans-serif;
+  --sans: var(--font-inter), system-ui, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+
+  min-height: 100dvh;
+  background: #fff;
+  color: var(--nero);
+  font: 400 18px / 1.6 var(--sans);
+}
+
+.pagina :focus-visible {
+  outline: 3px solid var(--nero);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+.pagina a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.salta {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 1;
+  padding: 12px 16px;
+  background: var(--nero);
+  color: #fff;
+}
+.salta:focus {
+  top: 16px;
+}
+
+.testata {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 20px 0;
+  font-size: 15px;
+}
+
+.contenuto {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 20px 96px;
+}
+
+.contenuto h1 {
+  margin: 8px 0 16px;
+  font: 400 clamp(32px, 6vw, 48px) / 1.1 var(--titoli);
+}
+.contenuto h2 {
+  margin: 64px 0 16px;
+  padding-top: 24px;
+  border-top: 1px solid var(--linea);
+  font: 400 28px / 1.2 var(--titoli);
+}
+.contenuto h3 {
+  margin: 32px 0 12px;
+  font-size: 20px;
+  font-weight: 600;
+}
+.contenuto p + p {
+  margin-top: 12px;
+}
+.contenuto code {
+  font-family: var(--mono);
+  font-size: 0.88em;
+  overflow-wrap: anywhere;
+}
+
+.etichetta {
+  font-size: 14px;
+  line-height: 1.3;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--grigio);
+}
+.contenuto nav h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+}
+
+.intro {
+  font-size: 20px;
+  color: var(--grigio);
+}
+
+.avviso {
+  margin-top: 24px !important;
+  padding: 16px 20px;
+  border: 1px solid var(--linea);
+}
+
+.contenuto nav {
+  margin-top: 40px;
+}
+.indice,
+.passi {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+  padding-left: 1.4em;
+  list-style: decimal;
+}
+.passi li::marker,
+.indice li::marker {
+  color: var(--grigio);
+}
+.elenco {
+  display: grid;
+  gap: 10px;
+  margin: 12px 0;
+  padding-left: 1.2em;
+  list-style: disc;
+}
+
+.codice {
+  margin: 16px 0 8px;
+}
+.codice figcaption {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--grigio);
+}
+/* pre-wrap: nessuna area da scorrere, il testo va a capo */
+.codice pre {
+  margin: 8px 0 0;
+  padding: 16px 20px;
+  background: var(--fondo-codice);
+  border-left: 3px solid var(--nero);
+  font: 400 15px / 1.6 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.codice pre code {
+  font-size: inherit;
+}
