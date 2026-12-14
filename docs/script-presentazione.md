@@ -116,7 +116,7 @@ Il dossier è un file per segmento, ed è il cuore di tutto. Contiene i comporta
 **Per capire tu**
 - I codici servono a verificare: ogni giudizio della persona deve citare un codice, e tu puoi andare a vedere la frase originale.
 - I **buchi** servono all'astensione: se la persona «chi preferisce chiamare» non ha commenti sui vincoli, sui vincoli deve rispondere «non ho elementi».
-- I dossier del kit sono dimostrativi: le frasi le ho scritte io sui temi tipici delle recensioni telco. Dillo se te lo chiedono.
+- I dossier del kit sono per WindTre: citazioni copiate parola per parola da recensioni Trustpilot (lette il 14/12/2026), con data e link, senza nomi. Il 68% delle recensioni WindTre su Trustpilot ha una stella e abbiamo letto soprattutto quelle: le personas sono più critiche della media. Reddit e FibraClick non si sono lasciati leggere in automatico; il tutorial spiega come aggiungerli a mano.
 
 ## Slide 8 · Lei, in parallelo
 
@@ -166,12 +166,12 @@ HAL in 2001 rifiuta di aprire la porta. Le nostre personas devono saper rifiutar
 ## Slide 12 · Benvenuti nel deserto del reale
 
 **Cosa dici**
-È la frase di Morpheus in Matrix, quando Neo vede il mondo vero. Proviamo adesso. Abbiamo un'offerta fibra inventata e tre dossier dimostrativi.
+È la frase di Morpheus in Matrix, quando Neo vede il mondo vero. Proviamo adesso, su una pagina WindTre, con tre clienti costruiti dalle recensioni pubbliche su Trustpilot.
 
 **Demo (10 minuti), strada accessibile**
-1. Apri il Progetto su claude.ai, già preparato prima: istruzioni, rubrica, tre dossier, testo.
+1. Apri il Progetto in Claude Desktop, già preparato prima: istruzioni, rubrica, tre dossier e `pagina-windtre.md` (oppure `pagina-esempio.md`).
 2. Apri tre chat e incolla il prompt della persona, cambiando il dossier. Lancia le tre di seguito.
-3. Mentre rispondono, mostra il testo: «fino a 2,5 Gbit/s», l'asterisco sul prezzo, l'attivazione «gratis» con vincolo.
+3. Mentre rispondono, mostra la pagina: il prezzo in evidenza, gli asterischi, i vincoli, il «fino a».
 4. Leggi una risposta ad alta voce: le citazioni [P-xx] e almeno un «Non ho elementi».
 5. Incolla le tre risposte nella chat moderatrice e mostra la sintesi con il minority report.
 6. Chiedi al team: siete d'accordo con loro? Dove no?
@@ -180,7 +180,7 @@ HAL in 2001 rifiuta di aprire la porta. Le nostre personas devono saper rifiutar
 
 **Per capire tu**
 - Prepara tutto prima: il Progetto con i file caricati e un'esecuzione di `/test-copy` già fatta, nel caso la rete sia lenta.
-- Cosa aspettarsi: «chi cerca il prezzo vero» attacca prezzo e vincolo; «chi preferisce chiamare» non capisce FTTH e comodato e cerca un numero; «chi lavora da casa» contesta il «fino a» e chiede tempi di intervento. Sui loro buchi devono astenersi.
+- Cosa aspettarsi: «chi cerca il prezzo vero» cerca costi extra, aumenti e vincoli; «chi preferisce chiamare» cerca un numero e una persona, e diffida dell'assistente virtuale; «chi lavora da casa» chiede velocità reale e tempi del tecnico. Sui buchi devono astenersi: per esempio «chi lavora da casa» non ha commenti sul «fino a» né sui prezzi. Se ne parla senza dire «Non ho elementi», sta inventando: è un buon momento da mostrare al team.
 
 ## Slide 13 · Ho visto cose…
 

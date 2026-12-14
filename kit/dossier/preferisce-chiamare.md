@@ -1,52 +1,58 @@
-# Dossier · Chi preferisce chiamare
+# Dossier · Chi preferisce chiamare (WindTre)
 
-> **Dossier dimostrativo.** Le frasi sono scritte per la demo e riprendono temi ricorrenti nelle recensioni pubbliche delle telco. Nel pilota ogni riga va sostituita con una citazione vera, con il link alla fonte (percorso B) o l'ID del ticket anonimizzato (percorso A).
+> Citazioni copiate parola per parola da recensioni pubbliche di WindTre su Trustpilot, lette il 14/12/2026. Niente nomi. Le pagine di Trustpilot si aggiornano: una recensione può spostarsi su un'altra pagina.
 
 ## Segmento (comportamenti, non dati anagrafici)
 
-- Per attivare o cambiare un servizio telefona al servizio clienti o va in negozio.
-- Usa il sito per cercare informazioni, raramente per comprare.
-- Non conosce le sigle tecniche e teme di sbagliare scelta.
-- Resta a lungo con lo stesso operatore.
+- Per qualsiasi problema chiama il 159 e vuole parlare con una persona. [C-01] [C-03] [C-09]
+- Rifiuta l'assistente virtuale. [C-08] [C-12]
+- Quando il telefono non risolve, va in negozio. [C-06] [C-11]
+- Si fida di quello che gli dice l'operatore e scopre dopo che mancava qualcosa. [C-13] [C-14]
 
 ## Fonti
 
 | Campo | Valore |
 |---|---|
-| Percorso | B · materiale pubblico (dimostrativo) |
-| Commenti | 11 |
-| Periodo | — |
-| Canali | recensioni app store, forum, social |
+| Percorso | B · materiale pubblico |
+| Fonte | Trustpilot, https://it.trustpilot.com/review/windtre.it |
+| Citazioni | 16 |
+| Periodo | 23/11/2026 – 14/12/2026 |
+| Attenzione | Su Trustpilot il 68% delle recensioni WindTre ha una stella e abbiamo letto soprattutto quelle da 1 e 2 stelle: questa persona è più arrabbiata della media. |
 
 ## Le sue parole
 
-- [C-01] "FTTH, FTTC… non so cosa vogliono dire, voglio solo che internet vada."
-- [C-02] "Giga, mega, Gbit: per me è tutto uguale, mi basta vedere i film senza blocchi."
-- [C-03] "Prima di cliccare 'attiva' voglio parlare con una persona."
-- [C-04] "Ho paura di restare senza linea durante il passaggio."
-- [C-05] "Chi mi installa il modem? Devo fare io?"
-- [C-06] "Il numero dell'assistenza sul sito non si trova mai."
-- [C-07] "Comodato d'uso vuol dire che lo pago o no?"
-- [C-08] "Ho chiamato tre volte e ogni operatore mi ha detto una cosa diversa."
-- [C-09] "Se c'è scritto 'ci pensiamo noi' voglio sapere a cosa pensano."
-- [C-10] "Le scritte piccole in fondo non le leggo, chiedo a mio figlio."
-- [C-11] "Il pulsante 'verifica copertura' cosa fa? Mi chiede i dati?"
+- [C-01] «Dovevo fare una richiesta di carattere amministrativo ma non sono riuscito a parlare con nessun operatore» — 14/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it)
+- [C-02] «Il peggior servizio clienti telefonico di TUTTE le piattaforme possibili.» — 14/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it)
+- [C-03] «chiami il 159 e parli con l ai....parlare con un operatore è diventato impossibile» — 12/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3)
+- [C-04] «In 40 Min di attesa non sono riuscito a parlare con un operatore per il mio problema.» — 12/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3)
+- [C-05] «Continuavano a spostare la telefonata da un reparto all'altro, senza neanche sapere a chi mi passavano.» — 12/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3)
+- [C-06] «Nello store nulla da dire purtroppo non mi hanno potuto aiutare.» — 12/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3)
+- [C-07] «Personale giovani e impreparati, non in grado di rispondere alle domande» — 12/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3)
+- [C-08] «Non si può parlare con intelligenza artificiale per un'ora, perchè ti ripete sempre le stesse cose» — 10/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=2&stars=1)
+- [C-09] «Dopo 50 minuti sono riuscita a parlare con un VERO operatore» — 10/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=2&stars=1)
+- [C-10] «Sono andato per assistenza e mi hanno detto di chiamare l’assistenza.» — 09/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=2&stars=1)
+- [C-11] «Ho dovuto riagganciare io il telefono e andare nel negozio dove ho fatto contratto per risolvere il problema» — 10/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=2&stars=1)
+- [C-12] «qualsiasi mezzo di comunicazione devo parlare con willy una voce virtuale che non serve a niente.» — 03/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?stars=2)
+- [C-13] «ho ricevuto info tecniche sbagliare da personale approssimativo e semi competente.» — 04/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?stars=2)
+- [C-14] «la persona del negozio non mi ha detto che il contratto per il cell era solo in 4G» — 23/11/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?stars=2)
+- [C-15] «Non è possibile dovere fare 12 chiamate ( dodici ) e mandare 4 PEC per un cambio di anagrafica.» — 12/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?stars=2)
+- [C-16] «quando ho chiesto all'operatrice perché insistesse nell'usare il termine sbagliato» — 14/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it)
 
-## Malintesi tipici
+## Dubbi e malintesi
 
-- Non sa che "comodato d'uso gratuito" implica la restituzione del modem. [C-07]
-- Crede che la migrazione la debba gestire lui. [C-04] [C-09]
+- Non sa a chi rivolgersi: il negozio rimanda al telefono e il telefono non risponde. [C-10] [C-11]
+- Le informazioni tecniche ricevute a voce si rivelano sbagliate o incomplete. [C-13] [C-14]
 
 ## Obiezioni
 
-- Non vuole comprare senza aver parlato con qualcuno. [C-03]
-- Teme il disservizio nel passaggio. [C-04]
+- L'assistente virtuale non risolve e non lascia parlare con una persona. [C-03] [C-08] [C-12]
+- Il personale non sa rispondere alle domande. [C-07] [C-13]
 
 ## Quando abbandona
 
-- Quando trova troppe sigle e non trova un numero da chiamare. [C-01] [C-06]
+- Dopo lunghe attese senza un operatore: chiude la chiamata o va in negozio. [C-04] [C-09] [C-11]
 
 ## Buchi (qui deve rispondere "Non ho elementi")
 
-- Prezzo dopo il primo anno: nessun commento.
-- Vincoli e penali: nessun commento.
+- Velocità della fibra e modem: nessun commento.
+- Cifre di prezzi, costi di attivazione e penali: nessun commento.

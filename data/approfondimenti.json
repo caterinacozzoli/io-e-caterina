@@ -3,7 +3,9 @@
     "titolo": "Park et al.: dati veri, non descrizioni",
     "contenuto": [
       "Il gruppo di Stanford ha intervistato 1.052 adulti americani per due ore ciascuno, con un intervistatore vocale AI, e ha raccolto anche survey ed esperimenti. Poi ha costruito una simulazione per ogni persona, cambiando ogni volta i dati di partenza: solo dati demografici, una breve descrizione scritta dalla persona stessa, le risposte alle survey, l'intervista, oppure survey e intervista insieme.",
-      { "sottotitolo": "I numeri che ci servono" },
+      {
+        "sottotitolo": "I numeri che ci servono"
+      },
       {
         "passi": [
           "Solo dati demografici: 60,4% di risposte uguali a quelle della persona vera (domande del General Social Survey).",
@@ -13,19 +15,29 @@
         ]
       },
       "I dati ricchi riducono anche le distorsioni tipiche delle simulazioni (medie sbagliate, risposte troppo simili tra loro, effetti gonfiati) e ne chiudono circa metà. Non migliorano invece le scelte economiche: le simulazioni restano più «razionali» delle persone.",
-      { "sottotitolo": "Per il nostro iter" },
+      {
+        "sottotitolo": "Per il nostro iter"
+      },
       "La persona sintetica va costruita con le parole dei clienti, non con un paragrafo che la descrive. E non va interrogata su prezzi e scelte d'acquisto."
     ],
     "link": [
-      { "testo": "Il paper su arXiv (versione aggiornata: «AI Simulations Grounded in Rich Self-Reports…»)", "url": "https://arxiv.org/abs/2411.10109" },
-      { "testo": "La sintesi di Stanford HAI", "url": "https://hai.stanford.edu/policy/simulating-human-behavior-with-ai-agents" }
+      {
+        "testo": "Il paper su arXiv (versione aggiornata: «AI Simulations Grounded in Rich Self-Reports…»)",
+        "url": "https://arxiv.org/abs/2411.10109"
+      },
+      {
+        "testo": "La sintesi di Stanford HAI",
+        "url": "https://hai.stanford.edu/policy/simulating-human-behavior-with-ai-agents"
+      }
     ]
   },
   "wang": {
     "titolo": "Wang et al.: comportamenti, non identità",
     "contenuto": [
       "Angelina Wang (Stanford), Jamie Morgenstern e John Dickerson hanno confrontato le risposte di 4 modelli con quelle di 3.200 persone vere, divise in 16 identità (età, genere, origine, disabilità). Il paper è stato accettato su Nature Machine Intelligence.",
-      { "sottotitolo": "Due problemi" },
+      {
+        "sottotitolo": "Due problemi"
+      },
       {
         "passi": [
           "Ritratto da fuori: il modello che «fa» un gruppo somiglia più a come gli altri immaginano quel gruppo che a come il gruppo parla di sé.",
@@ -33,10 +45,17 @@
         ]
       },
       "Alzare la temperatura non aiuta: le risposte diventano solo incoerenti. Funziona un po' meglio usare un nome proprio al posto dell'etichetta di identità, ma il problema resta.",
-      { "sottotitolo": "Per il nostro iter" },
+      {
+        "sottotitolo": "Per il nostro iter"
+      },
       "I segmenti si definiscono per comportamento: chi confronta i prezzi, chi preferisce chiamare, chi lavora da casa. Non per età o genere. E ci si aspetta personas meno varie dei clienti veri."
     ],
-    "link": [{ "testo": "Il paper su arXiv", "url": "https://arxiv.org/abs/2402.01908" }]
+    "link": [
+      {
+        "testo": "Il paper su arXiv",
+        "url": "https://arxiv.org/abs/2402.01908"
+      }
+    ]
   },
   "personacite": {
     "titolo": "PersonaCite: prove o silenzio",
@@ -44,17 +63,26 @@
       "Mario Truss (Adobe) ha costruito personas che, a ogni domanda, cercano tra i commenti reali dei clienti e rispondono solo con quelli. Se non trovano prove, lo dicono e indicano il tema scoperto, invece di inventare. Ogni risposta riporta da quali commenti viene.",
       "Propone anche una «carta d'identità» della persona: da quali canali vengono i dati, di che periodo, quanti utenti e messaggi ci sono dietro, su quali temi mancano dati.",
       "Il sistema è stato provato da 14 professionisti (UX, prodotto, social, customer success) su idee, mockup, post e landing page. È un prototipo di ricerca: l'autore dichiara di non aver ancora misurato quanto le risposte siano corrette.",
-      { "sottotitolo": "Per il nostro iter" },
+      {
+        "sottotitolo": "Per il nostro iter"
+      },
       "Ogni dossier ha identificativi per riga (`[P-03]`), ogni giudizio li cita, e «Non ho elementi» è una risposta prevista. La tabella Fonti in cima al dossier è la nostra carta d'identità."
     ],
-    "link": [{ "testo": "PersonaCite su arXiv", "url": "https://arxiv.org/abs/2601.22288" }]
+    "link": [
+      {
+        "testo": "PersonaCite su arXiv",
+        "url": "https://arxiv.org/abs/2601.22288"
+      }
+    ]
   },
   "nng": {
     "titolo": "Cosa dice Nielsen Norman Group",
     "contenuto": [
       "Nel 2024 NN/g ha rifatto con utenti sintetici tre studi già condotti con persone vere. Gli utenti sintetici dicevano di aver finito tutti i corsi online (le persone vere li abbandonavano), elencavano bisogni senza priorità e approvavano ogni concetto in modo vago.",
       "Nel 2026 ha confrontato 120 rispondenti sintetici con 604 umani sulla stessa domanda. La conclusione generale era la stessa, ma gli umani usavano più di 50 etichette diverse e i sintetici circa 12: le risposte rare spariscono.",
-      { "sottotitolo": "Le regole che ne escono" },
+      {
+        "sottotitolo": "Le regole che ne escono"
+      },
       {
         "passi": [
           "Usarli per preparare la ricerca: capire un tema, scegliere le domande, provare una traccia.",
@@ -64,8 +92,14 @@
       }
     ],
     "link": [
-      { "testo": "Synthetic Users: If, When, and How to Use AI-Generated «Research»", "url": "https://www.nngroup.com/articles/synthetic-users/" },
-      { "testo": "Synthetic Users vs. Human Respondents", "url": "https://www.nngroup.com/articles/synthetic-users-vs-human-respondents/" }
+      {
+        "testo": "Synthetic Users: If, When, and How to Use AI-Generated «Research»",
+        "url": "https://www.nngroup.com/articles/synthetic-users/"
+      },
+      {
+        "testo": "Synthetic Users vs. Human Respondents",
+        "url": "https://www.nngroup.com/articles/synthetic-users-vs-human-respondents/"
+      }
     ]
   },
   "altre-fonti": {
@@ -74,15 +108,32 @@
       "Argyle et al. (2023) è il paper che ha aperto il filone: un modello condizionato con profili di persone reali riproduce bene le tendenze dei gruppi, non le risposte del singolo. I segmenti «tiepidi» sono i più difficili.",
       "UXAgent (CHI 2025) fa navigare davvero un sito a centinaia di agenti. I ricercatori lo trovano utile per preparare uno studio, ma i dati grezzi sono difficili da leggere e manca un confronto con persone vere.",
       "Glasgow Research propone il ciclo più pratico: ipotesi dai sintetici, priorità, verifica con persone vere, poi annotare dove i due risultati divergono.",
-      { "sottotitolo": "Le piattaforme" },
+      {
+        "sottotitolo": "Le piattaforme"
+      },
       "Synthetic Users, Artificial Societies, Evidenza, Aaru e altre fanno quello che costruiamo noi, con dati propri o caricati dal cliente. I numeri di accuratezza che pubblicano sono loro, non verificati da terzi. Uno è utile per noi: nei focus group simulati di Artificial Societies i partecipanti riprendono l'idea di un altro nel 46% dei turni, contro il 29% dei gruppi reali. I sintetici si danno ragione più delle persone."
     ],
     "link": [
-      { "testo": "Argyle et al., Out of One, Many", "url": "https://arxiv.org/abs/2209.06899" },
-      { "testo": "UXAgent", "url": "https://arxiv.org/abs/2502.12561" },
-      { "testo": "Glasgow Research, Synthetic Users in UX Research", "url": "https://blog.glasgow.works/blog/synthetic-users-ux-research/" },
-      { "testo": "Artificial Societies, pagina di valutazione", "url": "https://societies.ai/eval" },
-      { "testo": "AIMultiple, panoramica delle piattaforme", "url": "https://aimultiple.com/synthetic-users" }
+      {
+        "testo": "Argyle et al., Out of One, Many",
+        "url": "https://arxiv.org/abs/2209.06899"
+      },
+      {
+        "testo": "UXAgent",
+        "url": "https://arxiv.org/abs/2502.12561"
+      },
+      {
+        "testo": "Glasgow Research, Synthetic Users in UX Research",
+        "url": "https://blog.glasgow.works/blog/synthetic-users-ux-research/"
+      },
+      {
+        "testo": "Artificial Societies, pagina di valutazione",
+        "url": "https://societies.ai/eval"
+      },
+      {
+        "testo": "AIMultiple, panoramica delle piattaforme",
+        "url": "https://aimultiple.com/synthetic-users"
+      }
     ]
   },
   "claude": {
@@ -92,7 +143,12 @@
       "Per le personas è la strada più accessibile: si caricano nel Progetto la rubrica e i dossier, poi si apre una chat per ogni persona. Le chat non si vedono tra loro, quindi i giudizi restano indipendenti.",
       "Il limite è che l'orchestratore sei tu: copi i giudizi da una chat all'altra e tieni il conto a mano. Va bene per una pagina, non per dieci."
     ],
-    "link": [{ "testo": "Cosa sono i Progetti di Claude", "url": "https://support.claude.com/en/articles/9517075-what-are-projects" }]
+    "link": [
+      {
+        "testo": "Cosa sono i Progetti di Claude",
+        "url": "https://support.claude.com/en/articles/9517075-what-are-projects"
+      }
+    ]
   },
   "cowork": {
     "titolo": "Cowork",
@@ -102,15 +158,23 @@
       "Per noi è la via di mezzo: si apre la cartella del kit e si chiede di seguire `test-copy.md`. Non l'abbiamo ancora provato con il kit, quindi in demo usiamo le altre due strade."
     ],
     "link": [
-      { "testo": "Claude Cowork", "url": "https://claude.com/product/cowork" },
-      { "testo": "Come iniziare con Cowork", "url": "https://support.claude.com/en/articles/13345190" }
+      {
+        "testo": "Claude Cowork",
+        "url": "https://claude.com/product/cowork"
+      },
+      {
+        "testo": "Come iniziare con Cowork",
+        "url": "https://support.claude.com/en/articles/13345190"
+      }
     ]
   },
   "claude-code": {
     "titolo": "Perché Claude Code",
     "contenuto": [
       "Claude Code è l'agente di Anthropic che gira nel terminale, sul tuo computer. Legge e scrive i file della cartella in cui lo apri e può lanciare altri agenti.",
-      { "sottotitolo": "Cosa ci dà in più per le personas" },
+      {
+        "sottotitolo": "Cosa ci dà in più per le personas"
+      },
       {
         "passi": [
           "Indipendenza per costruzione: ogni persona è un subagent con un contesto suo e non vede le altre.",
@@ -121,19 +185,32 @@
       },
       "Il prezzo è il terminale: serve un minimo di confidenza, oppure qualcuno che prepari la cartella una volta."
     ],
-    "link": [{ "testo": "Claude Code, panoramica", "url": "https://code.claude.com/docs/en/overview" }]
+    "link": [
+      {
+        "testo": "Claude Code, panoramica",
+        "url": "https://code.claude.com/docs/en/overview"
+      }
+    ]
   },
   "subagent": {
     "titolo": "Subagent e orchestratore",
     "contenuto": [
       "Un subagent è un assistente specializzato che la sessione principale lancia per un compito. Ha istruzioni sue, strumenti limitati e un contesto separato: fa il lavoro e restituisce solo il risultato.",
       "L'orchestratore è la sessione principale. Nel kit è il comando `/test-copy`: lancia un subagent `persona` per ogni dossier, raccoglie i giudizi, li rende anonimi, li ripassa per la discussione e scrive la sintesi.",
-      { "sottotitolo": "E gli agent teams?" },
+      {
+        "sottotitolo": "E gli agent teams?"
+      },
       "Gli agent teams di Claude Code fanno parlare gli agenti direttamente tra loro. Sono sperimentali, vanno attivati a mano e consumano molti più token. Per una discussione a turni basta l'orchestratore."
     ],
     "link": [
-      { "testo": "Subagent in Claude Code", "url": "https://code.claude.com/docs/en/sub-agents" },
-      { "testo": "Agent teams", "url": "https://code.claude.com/docs/en/agent-teams" }
+      {
+        "testo": "Subagent in Claude Code",
+        "url": "https://code.claude.com/docs/en/sub-agents"
+      },
+      {
+        "testo": "Agent teams",
+        "url": "https://code.claude.com/docs/en/agent-teams"
+      }
     ]
   },
   "skill": {
@@ -143,7 +220,12 @@
       "Nel kit la skill è la rubrica: le quattro domande, i cinque criteri, le pile del card sorting e il formato della risposta. Tutte le personas la seguono, così i giudizi si possono confrontare.",
       "Su claude.ai la stessa rubrica si può caricare come skill personale oppure, più semplicemente, come file del Progetto."
     ],
-    "link": [{ "testo": "Cosa sono le skill", "url": "https://support.claude.com/en/articles/12512176-what-are-skills" }]
+    "link": [
+      {
+        "testo": "Cosa sono le skill",
+        "url": "https://support.claude.com/en/articles/12512176-what-are-skills"
+      }
+    ]
   },
   "mcp": {
     "titolo": "MCP e connettori",
@@ -152,7 +234,12 @@
       "Per le personas serve quando i commenti diventano troppi per stare in un dossier. Si indicizzano in un piccolo database e si espone una ricerca, per esempio `cerca-commenti(tema, segmento)`, limitata al segmento della persona.",
       "Per il pilota non serve: con qualche centinaio di commenti bastano i file del dossier."
     ],
-    "link": [{ "testo": "Model Context Protocol", "url": "https://modelcontextprotocol.io" }]
+    "link": [
+      {
+        "testo": "Model Context Protocol",
+        "url": "https://modelcontextprotocol.io"
+      }
+    ]
   },
   "plugin": {
     "titolo": "Plugin",
@@ -160,7 +247,12 @@
       "Un plugin impacchetta skill, subagent, comandi e connettori in un'unità che si installa con un comando. In Claude Code e in Cowork.",
       "Serve alla fine, quando il kit funziona: invece di copiare la cartella `.claude/` a ogni progetto, il team installa il plugin «personas-copy» e ha subito rubrica, persona e orchestratore."
     ],
-    "link": [{ "testo": "Plugin in Claude Code", "url": "https://code.claude.com/docs/en/plugins" }]
+    "link": [
+      {
+        "testo": "Plugin in Claude Code",
+        "url": "https://code.claude.com/docs/en/plugins"
+      }
+    ]
   },
   "tempi": {
     "titolo": "Da dove vengono i tempi",
@@ -198,7 +290,9 @@
     "titolo": "Percorso A: i dati interni",
     "contenuto": [
       "Ticket, trascrizioni di chiamate e chat, commenti NPS e survey del cliente telco. Sono i dati migliori perché parlano esattamente di quel servizio e di quel sito.",
-      { "sottotitolo": "Prima di tutto, l'anonimizzazione" },
+      {
+        "sottotitolo": "Prima di tutto, l'anonimizzazione"
+      },
       {
         "passi": [
           "Si coinvolge il DPO del cliente prima di toccare i dati: base giuridica, finalità, dove vengono elaborati.",
@@ -215,7 +309,9 @@
     "titolo": "Percorso B: il materiale pubblico",
     "contenuto": [
       "Recensioni negli store delle app, siti di recensioni, forum tecnici e di consumatori, discussioni sui social, commenti sotto i confronti tra offerte.",
-      { "sottotitolo": "Come raccoglierlo" },
+      {
+        "sottotitolo": "Come raccoglierlo"
+      },
       {
         "passi": [
           "Per ogni segmento si cercano 30-50 commenti pertinenti al tipo di pagina (prezzi, attivazione, velocità, assistenza).",
@@ -231,31 +327,41 @@
   "dossier": {
     "titolo": "Com'è fatto un dossier",
     "contenuto": [
-      "Un file markdown per segmento, corto: tutto deve stare nel contesto della persona. Nel kit trovi tre esempi in `dossier/`.",
+      "Un file markdown per segmento, corto: tutto deve stare nel contesto della persona. Nel kit ce ne sono tre, per WindTre, in `dossier/`.",
       {
         "passi": [
           "Segmento: 3-4 comportamenti osservabili, niente età o genere.",
           "Fonti: percorso, numero di commenti, periodo, canali.",
           "Le sue parole: le citazioni, ognuna con un identificativo (`[P-01]`) e il link o l'ID del ticket.",
-          "Malintesi tipici, obiezioni, quando abbandona: ogni punto rimanda alle citazioni.",
+          "Dubbi e malintesi, obiezioni, quando abbandona: ogni punto rimanda alle citazioni.",
           "Buchi: i temi su cui non ci sono dati. Lì la persona deve dire «Non ho elementi»."
         ]
       },
-      "I dossier del kit sono dimostrativi: le frasi sono scritte per la demo. Nel pilota si sostituiscono con citazioni vere."
+      "I dossier del kit citano recensioni pubbliche di WindTre su Trustpilot (14/12/2026), con data e link, senza nomi. Sono soprattutto da 1 e 2 stelle: lo dichiariamo nella tabella Fonti."
     ]
   },
   "esecuzione": {
     "titolo": "I tre round, nel dettaglio",
     "contenuto": [
-      { "sottotitolo": "1 · Giudizi indipendenti" },
+      {
+        "sottotitolo": "1 · Giudizi indipendenti"
+      },
       "Ogni persona riceve solo il suo dossier, il testo e la rubrica, e risponde alle quattro domande e ai criteri. In parallelo, senza vedere le altre.",
-      { "sottotitolo": "Controllo di coerenza" },
+      {
+        "sottotitolo": "Controllo di coerenza"
+      },
       "Si rilancia la stessa richiesta a una persona. Se più di due voti su cinque cambiano di più di un punto, la persona è instabile e i suoi giudizi valgono meno.",
-      { "sottotitolo": "2 · Discussione" },
+      {
+        "sottotitolo": "2 · Discussione"
+      },
       "L'orchestratore mostra a tutte i giudizi delle altre, anonimi. Ognuna conferma o cambia, ma può cambiare solo se la prova portata vale anche per il suo dossier. Un solo round: di più, le personas convergono.",
-      { "sottotitolo": "3 · Card sorting" },
+      {
+        "sottotitolo": "3 · Card sorting"
+      },
       "I messaggi della pagina diventano carte. Ogni persona, da sola, le mette in quattro pile: chiaro e utile, non lo capisco, non mi fido, non mi interessa. L'orchestratore calcola l'accordo per ogni carta: le carte senza maggioranza sono le più interessanti.",
-      { "sottotitolo": "Minority report" },
+      {
+        "sottotitolo": "Minority report"
+      },
       "Nella sintesi i problemi visti da una sola persona hanno una sezione loro. Spesso sono proprio i casi rari che i modelli tendono a perdere."
     ]
   },
@@ -263,7 +369,9 @@
     "titolo": "Il confronto con i tester",
     "contenuto": [
       "Stesso testo, stesse quattro domande, stesso card sorting, a 5-8 persone vere. Colleghi di altri team vanno bene per il pilota, purché non abbiano scritto o letto il copy.",
-      { "sottotitolo": "Cosa si misura" },
+      {
+        "sottotitolo": "Cosa si misura"
+      },
       {
         "passi": [
           "Problemi trovati da entrambi: quanti dei problemi dei tester hanno trovato anche le personas.",
@@ -285,17 +393,18 @@
     ]
   },
   "demo-claudeai": {
-    "titolo": "Demo · la strada accessibile (claude.ai)",
+    "titolo": "Demo · la strada accessibile (Claude Desktop)",
     "contenuto": [
       {
         "passi": [
-          "Crea un Progetto «Io e Caterina · test copy» e incolla nelle istruzioni il testo di `claude-ai/istruzioni-progetto.md`.",
-          "Carica nei file del Progetto la rubrica, i tre dossier e il testo da valutare.",
-          "Apri una chat per ogni persona e incolla `claude-ai/prompt-persona.md`, cambiando il nome del dossier.",
-          "Apri una chat «moderatrice», incolla `claude-ai/prompt-moderatrice.md` e poi le tre risposte."
+          "Scarica il kit dal tutorial: un ZIP con rubrica, tre dossier WindTre e i prompt.",
+          "In Claude Desktop crea un Progetto, incolla le istruzioni e carica rubrica e dossier.",
+          "In una chat «preparazione» trasforma il testo della pagina windtre.it in `pagina-windtre.md` e caricalo nel Progetto.",
+          "Apri una chat per ogni persona con `prompt-persona.md`, cambiando il nome del dossier.",
+          "Apri una chat «moderatrice», incolla `prompt-moderatrice.md` e poi le tre risposte."
         ]
       },
-      "Il tutorial completo è nella pagina «Tutorial» della presentazione."
+      "Il tutorial completo, con i file da scaricare, è nella pagina «Tutorial» della presentazione."
     ]
   },
   "demo-code": {
@@ -309,7 +418,9 @@
           "Leggi `risultati/<data>/sintesi.md`."
         ]
       },
-      { "codice": "cd kit\nclaude\n/test-copy copy/offerta-fibra.md" }
+      {
+        "codice": "cd kit\nclaude\n/test-copy copy/offerta-fibra.md"
+      }
     ]
   }
 }

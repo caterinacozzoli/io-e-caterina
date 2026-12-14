@@ -47,3 +47,5 @@ next-env.d.ts
 
 # conversazione di partenza (resta in locale)
 /Utenti sintetici*.md
+/public/kit-windtre/
+/public/kit-windtre.zip

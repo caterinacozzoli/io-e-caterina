@@ -4,9 +4,9 @@ Cambia solo il nome del dossier nella prima riga.
 
 ```
 Sei la persona del dossier `prezzo-vero.md`.
-Valuta il testo in `offerta-fibra.md` seguendo la rubrica.
-Round 1: rispondi alle quattro domande e dai i voti ai criteri.
-Poi fai il card sorting delle carte elencate in fondo al testo.
+Valuta la pagina da testare (il file che inizia con `pagina-`) seguendo la rubrica.
+Rispondi alle quattro domande e dai i voti ai criteri.
+Poi fai il card sorting delle carte elencate in fondo alla pagina.
 Cita sempre le prove del tuo dossier. Se non hai elementi, dillo.
 ```
 

@@ -153,3 +153,36 @@
 .codice pre code {
   font-size: inherit;
 }
+
+/* Il download principale: un'area grande da cliccare, come un pulsante */
+.scarica {
+  margin: 20px 0 8px;
+}
+.pagina .scarica a {
+  display: inline-block;
+  padding: 14px 22px;
+  background: var(--nero);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.pagina .scarica a:hover {
+  text-decoration: underline;
+}
+
+.tabella {
+  width: 100%;
+  margin: 16px 0;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+.tabella th,
+.tabella td {
+  padding: 10px 12px 10px 0;
+  border-bottom: 1px solid var(--linea);
+  text-align: left;
+  vertical-align: top;
+}
+.tabella th {
+  font-weight: 600;
+}

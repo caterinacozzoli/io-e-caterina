@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "rm -rf public/kit-windtre public/kit-windtre.zip && mkdir -p public/kit-windtre && cp kit/claude-desktop/*.md kit/dossier/*.md public/kit-windtre/ && cp kit/.claude/skills/rubrica-copy/SKILL.md public/kit-windtre/rubrica.md && cp kit/copy/offerta-fibra.md public/kit-windtre/pagina-esempio.md && cd public && zip -qr kit-windtre.zip kit-windtre",
     "build": "next build",
     "start": "next start"
   },

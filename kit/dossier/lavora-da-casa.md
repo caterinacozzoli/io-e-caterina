@@ -1,51 +1,55 @@
-# Dossier · Chi lavora da casa
+# Dossier · Chi lavora da casa (WindTre)
 
-> **Dossier dimostrativo.** Le frasi sono scritte per la demo e riprendono temi ricorrenti nelle recensioni pubbliche delle telco. Nel pilota ogni riga va sostituita con una citazione vera, con il link alla fonte (percorso B) o l'ID del ticket anonimizzato (percorso A).
+> Citazioni copiate parola per parola da recensioni pubbliche di WindTre su Trustpilot, lette il 14/12/2026. Niente nomi. Le pagine di Trustpilot si aggiornano: una recensione può spostarsi su un'altra pagina.
 
 ## Segmento (comportamenti, non dati anagrafici)
 
-- Usa la connessione per lavorare: videochiamate, caricamento di file, accesso remoto.
-- Un'ora senza linea per lui è un'ora persa di lavoro.
-- Legge le schede tecniche e misura la velocità con gli speed test.
-- Valuta l'operatore soprattutto per i tempi di intervento.
+- Ha bisogno della linea fissa per lavorare: quando cade, passa alla rete mobile o resta bloccato. [L-09] [L-10]
+- Misura la velocità reale e la confronta con quella promessa. [L-02] [L-03]
+- Conta i giorni di guasto e i tempi del tecnico. [L-05] [L-11] [L-12] [L-14]
+- Ha già cambiato modem o chiamato più volte per lo stesso problema. [L-04] [L-06]
 
 ## Fonti
 
 | Campo | Valore |
 |---|---|
-| Percorso | B · materiale pubblico (dimostrativo) |
-| Commenti | 11 |
-| Periodo | — |
-| Canali | forum tecnici, recensioni, social |
+| Percorso | B · materiale pubblico |
+| Fonte | Trustpilot, https://it.trustpilot.com/review/windtre.it |
+| Citazioni | 14 |
+| Periodo | 04/12/2026 – 13/12/2026 |
+| Attenzione | Su Trustpilot il 68% delle recensioni WindTre ha una stella e abbiamo letto soprattutto quelle da 1 e 2 stelle: questa persona è più arrabbiata della media. |
 
 ## Le sue parole
 
-- [L-01] "'Fino a 2,5 giga' non vuol dire niente: dimmi la velocità minima garantita."
-- [L-02] "L'upload mi serve quanto il download, per le videochiamate e i backup."
-- [L-03] "Con lo speed test arrivo a metà della velocità promessa."
-- [L-04] "'Assistenza dedicata' significa che rispondono in giornata o tra una settimana?"
-- [L-05] "Quando cade la linea mi serve un tecnico entro 24 ore, non un ticket."
-- [L-06] "Il modem del gestore spesso va cambiato: posso usare il mio?"
-- [L-07] "Wi-Fi 7 è bello, ma i miei dispositivi non lo supportano."
-- [L-08] "'Senza limiti' l'ho già sentito: poi in certe fasce orarie rallenta."
-- [L-09] "Per la migrazione voglio una data certa, non 'entro qualche settimana'."
-- [L-10] "Mi serve un IP statico e sul sito non se ne parla."
-- [L-11] "La copertura FTTH la verifico sempre, non mi fido della pagina dell'offerta."
+- [L-01] «Wind 3 fibra si interrompe in continuazione, creando un disservizio funziona senza internet.» — 10/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=2&stars=1)
+- [L-02] «Spesso la connessione è così lenta che mi sembra di essere tornato ai 56k.» — 11/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=2&stars=1)
+- [L-03] «peccato che il super modem wind stia viaggiando alla stratosferica velocità in download di 2,5 mbs» — 08/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [L-04] «mi hanno cambiato il modem e riscontrato ad ogni chiamata il malfunzionamento dello stesso» — 08/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [L-05] «mandano il tecnico (che puntualmente arriva dopo 3 giorni)» — 09/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [L-06] «ogni 2x3 non parte il wifi e bisogna passare le ore al telefono» — 09/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [L-07] «i tecnici di Open Fiber non si sono presentati all'appuntamento senza nessun preavviso» — 04/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [L-08] «Ho cambiato operatore telefonico di casa attivando Wind, da 2 mesi non funziona quasi nulla» — 09/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [L-09] «sono rimasto bloccato in casa senza recarmi a lavoro x 4 ore» — 09/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [L-10] «Sono su Internet da reta mobile dato che la rete fissa non funziona da due giorni» (titolo) — 08/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?stars=2)
+- [L-11] «20 giorni senza linea fissa, telefono muto ma bolletta regolarmente inviata e pagata.» — 13/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=2)
+- [L-12] «È venuto il tecnico a fare il sopralluogo e ancora oggi a distanza di quasi un mese» — 12/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3)
+- [L-13] «Velocità internet scandalosa e servizi inesistenti.» (titolo) — 08/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [L-14] «Oggi sarebbero dovuti venire dopo 2 mesi per sistemare e ultimare il passaggio» — 09/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
 
-## Malintesi tipici
+## Dubbi e malintesi
 
-- Legge "fino a" come velocità che avrà davvero. [L-01] [L-03]
+- Nessuno emerso dai commenti letti.
 
 ## Obiezioni
 
-- Promesse di velocità senza un minimo garantito. [L-01] [L-08]
-- Assistenza descritta senza tempi di intervento. [L-04] [L-05]
+- La linea si interrompe e la bolletta arriva lo stesso. [L-01] [L-11]
+- La velocità reale è lontana da quella promessa. [L-03] [L-13]
 
 ## Quando abbandona
 
-- Quando non trova tempi di intervento o data di migrazione. [L-05] [L-09]
+- Quando la linea non funziona per giorni o settimane. [L-08] [L-10] [L-11]
 
 ## Buchi (qui deve rispondere "Non ho elementi")
 
-- Prezzo e promozioni: nessun commento.
-- Chiamate verso fissi e mobili: nessun commento.
+- Prezzi, vincoli e penali: nessun commento.
+- La formula "fino a" e la velocità in upload: nessun commento le cita.

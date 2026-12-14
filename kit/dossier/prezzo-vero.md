@@ -1,51 +1,59 @@
-# Dossier · Chi cerca il prezzo vero
+# Dossier · Chi cerca il prezzo vero (WindTre)
 
-> **Dossier dimostrativo.** Le frasi sono scritte per la demo e riprendono temi ricorrenti nelle recensioni pubbliche delle telco. Nel pilota ogni riga va sostituita con una citazione vera, con il link alla fonte (percorso B) o l'ID del ticket anonimizzato (percorso A).
+> Citazioni copiate parola per parola da recensioni pubbliche di WindTre su Trustpilot, lette il 14/12/2026. Niente nomi. Le pagine di Trustpilot si aggiornano: una recensione può spostarsi su un'altra pagina.
 
 ## Segmento (comportamenti, non dati anagrafici)
 
-- Confronta almeno tre offerte prima di decidere, spesso su un comparatore.
-- Ha già cambiato operatore due o più volte, sempre per il prezzo.
-- Legge le note a piè di pagina e cerca gli asterischi.
-- Ha avuto almeno una brutta sorpresa in bolletta.
+- Controlla la bolletta e si accorge di ogni aumento. [P-06] [P-08] [P-14]
+- Prima di firmare chiede se il prezzo resta uguale per tutto il contratto. [P-02]
+- Scopre vincoli e costi dopo la firma. [P-05] [P-11] [P-16]
+- È cliente da anni e si sente trattato peggio dei nuovi clienti. [P-03] [P-15]
 
 ## Fonti
 
 | Campo | Valore |
 |---|---|
-| Percorso | B · materiale pubblico (dimostrativo) |
-| Commenti | 12 |
-| Periodo | — |
-| Canali | recensioni app store, forum, social |
+| Percorso | B · materiale pubblico |
+| Fonte | Trustpilot, https://it.trustpilot.com/review/windtre.it |
+| Citazioni | 16 |
+| Periodo | 04/12/2026 – 14/12/2026 |
+| Attenzione | Su Trustpilot il 68% delle recensioni WindTre ha una stella e abbiamo letto soprattutto quelle da 1 e 2 stelle: questa persona è più arrabbiata della media. |
 
 ## Le sue parole
 
-- [P-01] "Ogni volta il prezzo in grande è quello dei primi mesi, poi raddoppia."
-- [P-02] "Vorrei sapere quanto pago il secondo anno, non solo il primo."
-- [P-03] "Attivazione gratis… e poi se te ne vai prima la paghi a rate. Gratis non è."
-- [P-04] "Quando vedo un asterisco vado subito in fondo alla pagina."
-- [P-05] "Il modem in comodato: se recedo devo riportarlo? E se non lo riporto?"
-- [P-06] "'Nessun costo nascosto' lo scrivono tutti. Poi trovi i costi di disattivazione."
-- [P-07] "Mi interessa il totale su due anni, il resto è marketing."
-- [P-08] "Mi hanno cambiato il prezzo dopo un anno con un SMS, l'ho scoperto in bolletta."
-- [P-09] "Il vincolo di 24 mesi deve stare vicino al prezzo, non in fondo."
-- [P-10] "Sui comparatori vedo subito il costo totale, sui siti degli operatori mai."
+- [P-01] «Già dalla prima bolletta sono stati aggiunti costi e spese extra non inseriti nel contratto» — 14/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it)
+- [P-02] «Chiesto ripetutamente se 12,99€ fosse l'importo mensile fisso per 24 mesi» — 14/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it)
+- [P-03] «Sempre offerte x nuovi clienti mai x i vecchi.» — 14/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it)
+- [P-04] «il problema sono le spese accessorie per un cambio piano tariffario» — 14/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it)
+- [P-05] «l'operatrice non mi ha detto che avrei avuto 4 anni di vincolo per pagare il dispositivo» — 11/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=2&stars=1)
+- [P-06] «In poco più di 2 anni mi hanno fatto 2 aumenti di 5€ totali senza avvisarmi.» — 11/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=2&stars=1)
+- [P-07] «Esperienza pessima, finisco quasi sempre per pagare il doppio del previsto senza spiegazioni chiare» — 11/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=2&stars=1)
+- [P-08] «Aumento senza motivo in bolletta» (titolo) — 09/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [P-09] «mi hanno attivato a mia insaputa "RELOAD FOREVER" al costo di circa 4 euro al mese» — 09/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [P-10] «hanno tolto il rateizzo e mi hanno addebitato tutto in unica rata» — 09/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [P-11] «ma wind mi ha vincolato a mia insaputa per 24 mesi.» — 08/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [P-12] «dovrei ora pagare di recesso 190€ per passare alla fibra!» — 08/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=3&stars=1)
+- [P-13] «Poca chiarezza su costi nascosti.» — 05/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?stars=2)
+- [P-14] «Non mi sta bene l aumento della tariffa di 2 €» — 04/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?stars=2)
+- [P-15] «Sono vostro cliente da anni non c'è una offerta per risparmiare a gennaio vi lascio dopo più di 10 anni» — 14/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it)
+- [P-16] «Dopo l'attivazione ho scoperto che In effetti è previsto solo in 4G+» — 12/12/2026, [Trustpilot](https://it.trustpilot.com/review/windtre.it?page=2)
 
-## Malintesi tipici
+## Dubbi e malintesi
 
-- Pensa che "prezzo bloccato" valga per tutta la durata del contratto. [P-08]
-- Confonde il costo di attivazione con quello di disattivazione. [P-03]
+- Non sa se il prezzo resta fisso per tutto il vincolo o solo all'inizio. [P-02]
+- Confonde la rata del dispositivo con il vincolo del contratto. [P-05] [P-10]
 
 ## Obiezioni
 
-- Il prezzo in evidenza non è quello che pagherà. [P-01] [P-02]
-- "Gratis" con vincolo non è gratis. [P-03]
+- I costi veri arrivano dopo, in bolletta. [P-01] [P-07] [P-13]
+- Le offerte migliori sono solo per i nuovi clienti. [P-03] [P-15]
+- Il vincolo e le penali non gli sono stati detti. [P-11] [P-12]
 
 ## Quando abbandona
 
-- Quando non riesce a calcolare il totale su 24 mesi. [P-07] [P-10]
+- Dopo un aumento non annunciato, o quando non trova un'offerta per chi è già cliente. [P-06] [P-15]
 
 ## Buchi (qui deve rispondere "Non ho elementi")
 
-- Velocità tecnica e Wi-Fi: nessun commento.
-- Assistenza clienti: nessun commento.
+- Velocità della fibra, Wi-Fi e guasti: nessun commento.
+- Assistenza al telefono e nei negozi: nessun commento.

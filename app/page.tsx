@@ -546,7 +546,7 @@ const SLIDES: Slide[] = [
   {
     titolo: "Benvenuti nel deserto del reale",
     fase: "Demo",
-    sintesi: "Proviamo adesso, su un'offerta fibra inventata e tre dossier dimostrativi.",
+    sintesi: "Proviamo adesso: tre clienti WindTre costruiti da recensioni vere.",
     layout: s.demo,
     corpo: (
       <>
@@ -557,12 +557,12 @@ const SLIDES: Slide[] = [
           <p className={`${s.dettaglio} ${s.sottolinea}`}>
             <LinkEsterno href={KIT}>La cartella del kit su GitHub</LinkEsterno>
           </p>
-          <p className={s.nota}>I dossier della demo sono scritti per l&apos;occasione: nel pilota si sostituiscono con frasi vere.</p>
+          <p className={s.nota}>I dossier citano recensioni pubbliche su Trustpilot, soprattutto da una stella: le personas sono più critiche della media.</p>
         </div>
         <ol className={s.passi}>
           <li>
             <h3 className={s.voceTitolo}>
-              <Piu id="demo-claudeai">Strada accessibile · claude.ai</Piu>
+              <Piu id="demo-claudeai">Strada accessibile · Claude Desktop</Piu>
             </h3>
             <p className={s.descrizione}>Un Progetto con rubrica e dossier, una chat per persona, una chat moderatrice.</p>
           </li>
